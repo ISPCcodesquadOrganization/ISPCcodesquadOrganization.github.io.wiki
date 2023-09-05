@@ -1,6 +1,6 @@
 # Historias de usuarios 1
 
-### COMO... Usuario (comprador)
+    COMO... Usuario (comprador)
 
     QUIERO... Quiero comprar un paquete de viajes con las condiciones establecidas por el vendedor
 
@@ -9,7 +9,7 @@
 
 # Historias de usuarios 2
 
-### COMO... Desarrollador Web
+    COMO... Desarrollador Web
 
     QUIERO... Quiero asegurar que el sitio web sea responsive. 
 
@@ -18,7 +18,7 @@
 
 # Historias de usuarios 3
 
-### COMO... Usuario 
+    COMO... Usuario 
 
     QUIERO... Poder hacer click en un destino y ver más detalles del mismo.
 
@@ -27,7 +27,7 @@
 
 # Historias de usuarios 4
 
-### COMO... Dueño del sitio web
+    COMO... Dueño del sitio web
 
     QUIERO... Quiero que la página sea atractiva e intuitiva
 
