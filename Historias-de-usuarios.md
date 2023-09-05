@@ -1,4 +1,4 @@
-## Historias de usuarios 1
+** Historias de usuarios 1**
 
     COMO... Usuario (comprador)
 
@@ -7,7 +7,7 @@
     PARA... Disfrutar vacaciones con mi familia
 
 
-## Historias de usuarios 2
+** Historias de usuarios 2**
 
     COMO... Desarrollador Web
 
@@ -16,7 +16,7 @@
     PARA... Para que sea compatible con dispositivos móviles y se vea bien en diferentes tipos de pantalla.
 
 
-## Historias de usuarios 3
+** Historias de usuarios 3**
 
     COMO... Usuario 
 
@@ -25,7 +25,7 @@
     PARA... Conocer los detalles de viaje, del alojamiento, excursiones, entre otros.
 
 
-## Historias de usuarios 4
+** Historias de usuarios 4**
 
     COMO... Dueño del sitio web
 
