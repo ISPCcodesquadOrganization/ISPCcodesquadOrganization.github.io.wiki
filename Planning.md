@@ -1,6 +1,6 @@
 Welcome to the ISPCTour wiki!
 
-
+Fecha: 30-08-23
 En este encuentro estuvieron presentes:
 Gec, Leonel Enrique
 Orellana, Franco Rafael 
