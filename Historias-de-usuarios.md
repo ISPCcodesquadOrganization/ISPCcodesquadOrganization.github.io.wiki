@@ -1,6 +1,6 @@
 ** Historias de usuarios 1 **
 
-    COMO... Usuario (comprador)
+    COMO... Cliente (comprador)
 
     QUIERO... Quiero comprar un paquete de viajes con las condiciones establecidas por el vendedor
 
@@ -18,7 +18,7 @@
 
 ** Historias de usuarios 3 **
 
-    COMO... Usuario 
+    COMO... Cliente 
 
     QUIERO... Poder hacer click en un destino y ver más detalles del mismo.
 
