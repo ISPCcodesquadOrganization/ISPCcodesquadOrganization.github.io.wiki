@@ -1,4 +1,5 @@
 Fecha: 30/10/23
+
 Duración: 60 minutos
 
 Asistieron: 
