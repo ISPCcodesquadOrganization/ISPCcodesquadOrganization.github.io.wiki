@@ -1,3 +1,4 @@
 Adjuntamos documentación
 
-[IEEE830.pdf](https://github.com/ISPCcodesquadOrganization/ISPCTour/files/12677961/IEEE830.pdf)
+[IEE830.pdf](https://github.com/ISPCcodesquadOrganization/ISPCcodesquadOrganization.github.io/files/13061956/IEE830.pdf)
+
