@@ -16,4 +16,4 @@ Logramos distribuir las tareas de forma que nadie este sobrecargado de tareas. E
 Mejoras: 
 
 * En cuanto al Frontend, todavia no logramos definir una paleta definitiva(lo haremos para la entrega final). Preferimos intentar crear un carrito de compras aunque no se pedia en las consignas, el cual falta pulir, pero consideramos que es una buena práctica ir experimentando para el próximo año.
-* En cuanto al Backend, esperaremos a la correción para ver que mejorar. 
+* En cuanto al Backend, esperaremos a la correción para ver que mejorar. Esperamos poder mejorar nuestro diagrama de clases. 
